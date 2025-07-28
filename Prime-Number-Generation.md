@@ -42,10 +42,30 @@ This is an example of how it is used:
 ```python
 from EulerKit import primegeneration as pg # Import the primegeneration file from the EulerKit library
 
-pg.makePrimeFile(1, 100, /home/marco/prime_list.txt) # Generate a file of primes between 1 and 100
+pg.makePrimeFile(1, 100, "/home/marco/prime_list.txt") # Generate a file of primes between 1 and 100
 
 ```
 
 You would then be able to access that file and inside find something like this:
 ```
+2
+3
+5
+7
+11
+13
+17
+...
+71
+73
+79
+83
+89
+97
 ```
+
+This can then be accessed without having to generate primes at the start of your program again
+
+> [!NOTE]  
+> The `makePrimeFile` command is not very necessary unless your solution is very inefficient.
+> You should try to first optimize your code before trying to use it.
