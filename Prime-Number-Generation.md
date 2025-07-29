@@ -17,7 +17,7 @@ You would replace `[integer lower bound]` with the actual lower bound, and `[int
 
 This is an example of how it is  used:
 ```python
-from EulerKit import primegeneration as pg # Import the primegeneration file from the EulerKit library
+from EulerKit import primes as pg # Import the primegeneration file from the EulerKit library
 
 primes = pg.makePrimeList(1, 100) # Generate a list of primes between 1 and 100
 
@@ -40,7 +40,7 @@ You would replace `[integer lower bound]` with the actual lower bound, and `[int
 
 This is an example of how it is used:
 ```python
-from EulerKit import primegeneration as pg # Import the primegeneration file from the EulerKit library
+from EulerKit import primes as pg # Import the primegeneration file from the EulerKit library
 
 pg.makePrimeFile(1, 100, "/home/marco/prime_list.txt") # Generate a file of primes between 1 and 100
 
