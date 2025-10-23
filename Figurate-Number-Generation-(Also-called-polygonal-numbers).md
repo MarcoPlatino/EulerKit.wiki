@@ -33,7 +33,7 @@ The output of that program would be:
 ```
 
 > [!WARNING]  
-> The command does not generate pentagonal numbers within a certain range, it generates the pentagonal numbers in the order that you specify.
+> The command does not generate figurate numbers within a certain range, it generates the nth figurate number.
 > For example, if you call `generateFigurateNumbers(3, 10, "triangular")` it will generate the first through tenth triangular number.
 
 
