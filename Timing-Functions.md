@@ -50,4 +50,5 @@ Time Elapsed: 1.4042 seconds
 
 To make the timer directly print the seconds elapsed once you pause the timer, or to make the `end()` method return the amount of seconds elapsed, you can either call the end method as `t.end("print")` or `t.end("return")`.
 
-------
+The `programTimer` has `__enter__` and `__exit__` methods, meaning you can use it as a context manager for a `with` statement.
+
