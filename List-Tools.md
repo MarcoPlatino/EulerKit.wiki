@@ -3,7 +3,7 @@ The EulerKit library includes an, in progress, modules with various tools for ma
 ### Commands
 There are 2 commands. They are both located in the `listtools` module.
 
-#### Number to List
+## numberToList
 The `listtools` module includes a function to convert a number into a list, separating it at each digit. The function is called `numberToList`.
 
 It always returns a list.
@@ -28,5 +28,28 @@ The output would be:
 
 ```
 [1,2,3]
+```
+
+## listToNumber
+`listToNumber` converts a list into a number by concatenating each digit. It is more efficient than converting the number to a string and instead uses mathematical operations.
+
+Method signature:
+```python
+listToNumber([list of digits])
+```
+
+Example Usage:
+```python
+from EulerKit import listTools as lt
+
+exampleList = [1, 2, 3, 4, 5]
+
+exampleNumber = lt.listToNumber(exampleList)
+
+print(exampleNumber)
+```
+The output is:
+```
+12345
 ```
 
